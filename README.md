@@ -38,7 +38,7 @@ MainActivity.kt → Entry point
 
 ### Clone the Repository
 
-git clone [https://github.com/malikarshid01430-byte/MadhuMarga.git](https://github.com/malikarshid01430-byte/MadhuMarga.git)
+git clone [https://github.com/RSubhash2806/Grama-Khata.git](https://github.com/RSubhash2806/Grama-Khata.git)
 
 ---
 
